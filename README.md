@@ -11,6 +11,7 @@ I am interested in finance, business analysis, technology, and process automatio
 ### Personal Projects
 
 - [Uctogram](https://github.com/Terry-LT/Uctogram) — Personal finance Telegram bot for tracking income and expenses, managing monthly budgets, and generating Excel-based financial reports. Features automated backups and owner-only access.
+- [Znalonaut](https://github.com/Terry-LT/Znalonaut) — Self-hosted Telegram bot for practising university quizzes from Markdown or Word files.
 - [MeteoMood](https://github.com/Terry-LT/MeteoMood)
 - [Doc2Tabulka](https://github.com/Terry-LT/Doc2Tabulka)
 
